@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://late-sun-2288.yurabrozhik.workers.dev/sitemap.xml
