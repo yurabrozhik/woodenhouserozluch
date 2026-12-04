@@ -2,6 +2,8 @@
   "name": "late-sun-2288",
   "compatibility_date": "2026-12-04",
   "assets": {
-    "directory": "./"
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": false
   }
 }
